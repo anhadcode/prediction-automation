@@ -168,7 +168,7 @@ with col1:
 
     st.markdown("")
     if st.button("🚀 Launch Regression Tool", use_container_width=True, key="reg_btn"):
-        st.page_link("pages/auto.py", label="🚀 Launch Regression Tool")
+        st.page_link("auto.py", label="🚀 Launch Regression Tool")
 
 with col2:
     st.markdown("""
@@ -191,7 +191,7 @@ with col2:
 
     st.markdown("")
     if st.button("🚀 Launch Classification Tool", use_container_width=True, key="cls_btn"):
-        st.page_link("pages/Classification.py", label="🚀 Launch Classifier Tool")
+        st.page_link("Classification.py", label="🚀 Launch Classifier Tool")
 
 
 # ============================================================
